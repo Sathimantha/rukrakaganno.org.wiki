@@ -19,6 +19,10 @@ To undo all local changes and revert to original git repository status
 git stash -u
 ```
 
+To check git status
+```
+git status
+```
 
 
 ## For local preview
