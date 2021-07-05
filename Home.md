@@ -21,7 +21,7 @@ git stash -u
 
 
 
-For local preview
+## For local preview
 ```
 bundle exec jekyll serve --livereload
 ```
